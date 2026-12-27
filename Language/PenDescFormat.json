@@ -1,25 +1,11 @@
 ﻿{
   "Languages": [
     {
-      "Locale": "en-US",
-      "HasPenScalePattern": true,
-      "PenScalePattern": "Pendulum Scale\\s*=\\s*(\\d+)(?:\\s*,\\s*(\\d+))?",
-      "ScaleLineTemplate": "Pendulum Scale = {left}, {right}",
-      "PenHeaderMode": "Optional",
-      "PendulumHeader": "[ Pendulum Effect ]",
-      "HasSeparator": true,
-      "Separator": "----------------------------------------",
-      "HasMonsterHeader": true,
-      "MonsterHeaders": [
-        "[ Monster Effect ]",
-        "[ Flavor Text ]"
-      ]
-    },
-    {
-      "Locale": "de-DE",
+      "Locale": "YGOPro de-DE",
       "HasPenScalePattern": true,
       "PenScalePattern": "Pendelbereich\\s*=\\s*(\\d+)(?:\\s*,\\s*(\\d+))?",
       "ScaleLineTemplate": "Pendelbereich = {left}, {right}",
+      "SectionOrder": "PendulumFirst",
       "PenHeaderMode": "Optional",
       "PendulumHeader": "[ Pendeleffekt ]",
       "HasSeparator": true,
@@ -31,10 +17,27 @@
       ]
     },
     {
-      "Locale": "fr-FR",
+      "Locale": "YGOPro en-US",
+      "HasPenScalePattern": true,
+      "PenScalePattern": "Pendulum Scale\\s*=\\s*(\\d+)(?:\\s*,\\s*(\\d+))?",
+      "ScaleLineTemplate": "Pendulum Scale = {left}, {right}",
+      "SectionOrder": "PendulumFirst",
+      "PenHeaderMode": "Optional",
+      "PendulumHeader": "[ Pendulum Effect ]",
+      "HasSeparator": true,
+      "Separator": "----------------------------------------",
+      "HasMonsterHeader": true,
+      "MonsterHeaders": [
+        "[ Monster Effect ]",
+        "[ Flavor Text ]"
+      ]
+    },
+    {
+      "Locale": "YGOPro fr-FR",
       "HasPenScalePattern": true,
       "PenScalePattern": "Échelle Pendule\\s*=\\s*(\\d+)(?:\\s*,\\s*(\\d+))?",
       "ScaleLineTemplate": "Échelle Pendule = {left}, {right}",
+      "SectionOrder": "PendulumFirst",
       "PenHeaderMode": "Optional",
       "PendulumHeader": "[ Effet Pendule ]",
       "HasSeparator": true,
@@ -46,10 +49,11 @@
       ]
     },
     {
-      "Locale": "it-IT",
+      "Locale": "YGOPro it-IT",
       "HasPenScalePattern": true,
       "PenScalePattern": "Valore Pendulum\\s*=\\s*(\\d+)(?:\\s*,\\s*(\\d+))?",
       "ScaleLineTemplate": "Valore Pendulum = {left}, {right}",
+      "SectionOrder": "PendulumFirst",
       "PenHeaderMode": "Optional",
       "PendulumHeader": "[ Effetto Pendulum ]",
       "HasSeparator": true,
@@ -61,10 +65,11 @@
       ]
     },
     {
-      "Locale": "pt-PT",
+      "Locale": "YGOPro pt-PT",
       "HasPenScalePattern": true,
       "PenScalePattern": "Escala de Pêndulo\\s*=\\s*(\\d+)(?:\\s*,\\s*(\\d+))?",
       "ScaleLineTemplate": "Escala de Pêndulo = {left}, {right}",
+      "SectionOrder": "PendulumFirst",
       "PenHeaderMode": "Optional",
       "PendulumHeader": "[ Efeito de Pêndulo ]",
       "HasSeparator": true,
@@ -76,10 +81,91 @@
       ]
     },
     {
-      "Locale": "vi-VN",
+      "Locale": "YGOPro es-ES",
+      "HasPenScalePattern": true,
+      "PenScalePattern": "←◊?(\\d+)\\s*Escala\\s*(\\d+)◊?→",
+      "ScaleLineTemplate": "←◊{left} Escala {right}◊→",
+      "SectionOrder": "PendulumFirst",
+      "PenHeaderMode": "Always",
+      "PendulumHeader": "【Efecto de Péndulo】",
+      "HasSeparator": true,
+      "Separator": "━━━━━━━━━━━━━━━━━━━━━━━",
+      "HasMonsterHeader": true,
+      "MonsterHeaders": [
+        "【Efecto de Monstruo】",
+        "【Texto de Ambientación】"
+      ]
+    },
+    {
+      "Locale": "YGOPro ko-KR",
+      "HasPenScalePattern": false,
+      "PenScalePattern": null,
+      "ScaleLineTemplate": null,
+      "SectionOrder": "PendulumFirst",
+      "PenHeaderMode": "Always",
+      "PendulumHeader": "【펜듈럼 효과】",
+      "HasSeparator": false,
+      "Separator": null,
+      "HasMonsterHeader": true,
+      "MonsterHeaders": [
+        "【몬스터 효과】",
+        "【설명】"
+      ]
+    },
+    {
+      "Locale": "YGOPro zh-TW",
+      "HasPenScalePattern": false,
+      "PenScalePattern": null,
+      "ScaleLineTemplate": null,
+      "SectionOrder": "PendulumFirst",
+      "PenHeaderMode": "Always",
+      "PendulumHeader": "【靈擺效果】",
+      "HasSeparator": false,
+      "Separator": null,
+      "HasMonsterHeader": true,
+      "MonsterHeaders": [
+        "【怪獸效果】",
+        "【怪獸敘述】"
+      ]
+    },
+    {
+      "Locale": "YGOPro ja-JP",
+      "HasPenScalePattern": true,
+      "PenScalePattern": "【Ｐスケール：青([0-9０-９]+)／赤([0-9０-９]+)】",
+      "ScaleLineTemplate": "【Ｐスケール：青{left}／赤{right}】",
+      "SectionOrder": "PendulumFirst",
+      "PenHeaderMode": "Never",
+      "PendulumHeader": null,
+      "HasSeparator": false,
+      "Separator": null,
+      "HasMonsterHeader": true,
+      "MonsterHeaders": [
+        "【モンスター効果】",
+        "【フレイバーテキスト】"
+      ]
+    },
+    {
+      "Locale": "YGOPro zh-CN",
+      "HasPenScalePattern": true,
+      "PenScalePattern": "←\\s*(\\d+)\\s*【灵摆】\\s*(\\d+)\\s*→",
+      "ScaleLineTemplate": "←{left} 【灵摆】 {right}→",
+      "SectionOrder": "PendulumFirst",
+      "PenHeaderMode": "Never",
+      "PendulumHeader": null,
+      "HasSeparator": false,
+      "Separator": null,
+      "HasMonsterHeader": true,
+      "MonsterHeaders": [
+        "【怪兽效果】",
+        "【怪兽描述】"
+      ]
+    },
+    {
+      "Locale": "YGOPro vi-VN",
       "HasPenScalePattern": true,
       "PenScalePattern": "(?:Pendulum\\s*Scale|Giới\\s*Hạn\\s*Dao\\s*Động)\\s*=\\s*(\\d+)(?:\\s*,\\s*(\\d+))?",
       "ScaleLineTemplate": "Giới Hạn Dao Động = {left}, {right}",
+      "SectionOrder": "PendulumFirst",
       "PenHeaderMode": "Optional",
       "PendulumHeader": "[ Hiệu ứng Dao Động ]",
       "HasSeparator": true,
@@ -93,10 +179,141 @@
       ]
     },
     {
-      "Locale": "vi-VN EDO",
+      "Locale": "MD de-DE",
       "HasPenScalePattern": false,
       "PenScalePattern": null,
       "ScaleLineTemplate": null,
+      "SectionOrder": "MonsterFirst",
+      "PenHeaderMode": "Always",
+      "PendulumHeader": "[Pendeleffekt]",
+      "HasSeparator": false,
+      "Separator": null,
+      "HasMonsterHeader": false,
+      "MonsterHeaders": []
+    },
+    {
+      "Locale": "MD en-US",
+      "HasPenScalePattern": false,
+      "PenScalePattern": null,
+      "ScaleLineTemplate": null,
+      "SectionOrder": "MonsterFirst",
+      "PenHeaderMode": "Always",
+      "PendulumHeader": "[Pendulum Effect]",
+      "HasSeparator": false,
+      "Separator": null,
+      "HasMonsterHeader": false,
+      "MonsterHeaders": []
+    },
+    {
+      "Locale": "MD es-ES",
+      "HasPenScalePattern": false,
+      "PenScalePattern": null,
+      "ScaleLineTemplate": null,
+      "SectionOrder": "MonsterFirst",
+      "PenHeaderMode": "Always",
+      "PendulumHeader": "[Efecto de Péndulo]",
+      "HasSeparator": false,
+      "Separator": null,
+      "HasMonsterHeader": false,
+      "MonsterHeaders": []
+    },
+    {
+      "Locale": "MD fr-FR",
+      "HasPenScalePattern": false,
+      "PenScalePattern": null,
+      "ScaleLineTemplate": null,
+      "SectionOrder": "MonsterFirst",
+      "PenHeaderMode": "Always",
+      "PendulumHeader": "[Effet Pendule]",
+      "HasSeparator": false,
+      "Separator": null,
+      "HasMonsterHeader": false,
+      "MonsterHeaders": []
+    },
+    {
+      "Locale": "MD it-IT",
+      "HasPenScalePattern": false,
+      "PenScalePattern": null,
+      "ScaleLineTemplate": null,
+      "SectionOrder": "MonsterFirst",
+      "PenHeaderMode": "Always",
+      "PendulumHeader": "[Effetto Pendulum]",
+      "HasSeparator": false,
+      "Separator": null,
+      "HasMonsterHeader": false,
+      "MonsterHeaders": []
+    },
+    {
+      "Locale": "MD ja-JP",
+      "HasPenScalePattern": false,
+      "PenScalePattern": null,
+      "ScaleLineTemplate": null,
+      "SectionOrder": "MonsterFirst",
+      "PenHeaderMode": "Always",
+      "PendulumHeader": "【ペンデュラム効果】",
+      "HasSeparator": false,
+      "Separator": null,
+      "HasMonsterHeader": false,
+      "MonsterHeaders": []
+    },
+    {
+      "Locale": "MD ko-KR",
+      "HasPenScalePattern": false,
+      "PenScalePattern": null,
+      "ScaleLineTemplate": null,
+      "SectionOrder": "MonsterFirst",
+      "PenHeaderMode": "Always",
+      "PendulumHeader": "【펜듈럼 효과】",
+      "HasSeparator": false,
+      "Separator": null,
+      "HasMonsterHeader": false,
+      "MonsterHeaders": []
+    },
+    {
+      "Locale": "MD bt-BR",
+      "HasPenScalePattern": false,
+      "PenScalePattern": null,
+      "ScaleLineTemplate": null,
+      "SectionOrder": "MonsterFirst",
+      "PenHeaderMode": "Always",
+      "PendulumHeader": "[Efeito de Pêndulo]",
+      "HasSeparator": false,
+      "Separator": null,
+      "HasMonsterHeader": false,
+      "MonsterHeaders": []
+    },
+    {
+      "Locale": "MD zh-CN",
+      "HasPenScalePattern": false,
+      "PenScalePattern": null,
+      "ScaleLineTemplate": null,
+      "SectionOrder": "MonsterFirst",
+      "PenHeaderMode": "Always",
+      "PendulumHeader": "【灵摆效果】",
+      "HasSeparator": false,
+      "Separator": null,
+      "HasMonsterHeader": false,
+      "MonsterHeaders": []
+    },
+    {
+      "Locale": "MD zh-TW",
+      "HasPenScalePattern": false,
+      "PenScalePattern": null,
+      "ScaleLineTemplate": null,
+      "SectionOrder": "MonsterFirst",
+      "PenHeaderMode": "Always",
+      "PendulumHeader": "【鐘擺效果】",
+      "HasSeparator": false,
+      "Separator": null,
+      "HasMonsterHeader": false,
+      "MonsterHeaders": []
+    },
+    {
+      "Locale": "EDOPro vi-VN",
+      "HasPenScalePattern": false,
+      "PenScalePattern": null,
+      "ScaleLineTemplate": null,
+      "SectionOrder": "PendulumFirst",
       "PenHeaderMode": "Always",
       "PendulumHeader": "[ Hiệu ứng Dao Động ]",
       "HasSeparator": true,
@@ -108,85 +325,11 @@
       ]
     },
     {
-      "Locale": "es-ES",
-      "HasPenScalePattern": true,
-      "PenScalePattern": "←◊?(\\d+)\\s*Escala\\s*(\\d+)◊?→",
-      "ScaleLineTemplate": "←◊{left} Escala {right}◊→",
-      "PenHeaderMode": "Always",
-      "PendulumHeader": "【Efecto de Péndulo】",
-      "HasSeparator": true,
-      "Separator": "━━━━━━━━━━━━━━━━━━━━━━━",
-      "HasMonsterHeader": true,
-      "MonsterHeaders": [
-        "【Efecto de Monstruo】",
-        "【Texto de Ambientación】"
-      ]
-    },
-    {
-      "Locale": "ko-KR",
-      "HasPenScalePattern": false,
-      "PenScalePattern": null,
-      "ScaleLineTemplate": null,
-      "PenHeaderMode": "Always",
-      "PendulumHeader": "【펜듈럼 효과】",
-      "HasSeparator": false,
-      "Separator": null,
-      "HasMonsterHeader": true,
-      "MonsterHeaders": [
-        "【몬스터 효과】",
-        "【설명】"
-      ]
-    },
-    {
-      "Locale": "zh-TW",
-      "HasPenScalePattern": false,
-      "PenScalePattern": null,
-      "ScaleLineTemplate": null,
-      "PenHeaderMode": "Always",
-      "PendulumHeader": "【靈擺效果】",
-      "HasSeparator": false,
-      "Separator": null,
-      "HasMonsterHeader": true,
-      "MonsterHeaders": [
-        "【怪獸效果】",
-        "【怪獸敘述】"
-      ]
-    },
-    {
-      "Locale": "ja-JP",
-      "HasPenScalePattern": true,
-      "PenScalePattern": "【Ｐスケール：青([0-9０-９]+)／赤([0-9０-９]+)】",
-      "ScaleLineTemplate": "【Ｐスケール：青{left}／赤{right}】",
-      "PenHeaderMode": "Never",
-      "PendulumHeader": null,
-      "HasSeparator": false,
-      "Separator": null,
-      "HasMonsterHeader": true,
-      "MonsterHeaders": [
-        "【モンスター効果】",
-        "【フレイバーテキスト】"
-      ]
-    },
-    {
-      "Locale": "zh-CN",
-      "HasPenScalePattern": true,
-      "PenScalePattern": "←\\s*(\\d+)\\s*【灵摆】\\s*(\\d+)\\s*→",
-      "ScaleLineTemplate": "←{left} 【灵摆】 {right}→",
-      "PenHeaderMode": "Never",
-      "PendulumHeader": null,
-      "HasSeparator": false,
-      "Separator": null,
-      "HasMonsterHeader": true,
-      "MonsterHeaders": [
-        "【怪兽效果】",
-        "【怪兽描述】"
-      ]
-    },
-    {
       "Locale": "EDOPro",
       "HasPenScalePattern": false,
       "PenScalePattern": null,
       "ScaleLineTemplate": null,
+      "SectionOrder": "PendulumFirst",
       "PenHeaderMode": "Always",
       "PendulumHeader": "[ Pendulum Effect ]",
       "HasSeparator": true,
